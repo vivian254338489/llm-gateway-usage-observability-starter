@@ -1,0 +1,15 @@
+{
+  "_note": "Example-only placeholder pricing. Replace every value with current provider docs before using this report for decisions.",
+  "gpt-4.1-mini": {
+    "input_per_1m": 0.4,
+    "output_per_1m": 1.6
+  },
+  "gpt-4.1": {
+    "input_per_1m": 2,
+    "output_per_1m": 8
+  },
+  "text-embedding-3-small": {
+    "input_per_1m": 0.02,
+    "output_per_1m": 0
+  }
+}

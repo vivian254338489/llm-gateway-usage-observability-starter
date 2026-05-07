@@ -1,0 +1,26 @@
+{
+  "name": "llm-gateway-usage-observability-starter",
+  "version": "0.1.0",
+  "description": "Offline-first starter for summarizing OpenAI-compatible gateway usage logs, routes, costs, latency, errors, and budget notes.",
+  "type": "module",
+  "bin": {
+    "llm-gateway-usage": "./bin/llm-gateway-usage.js"
+  },
+  "scripts": {
+    "analyze": "node ./bin/llm-gateway-usage.js ./fixtures/openai-compatible-usage.json",
+    "check": "node ./scripts/check.js"
+  },
+  "keywords": [
+    "llm-gateway",
+    "observability",
+    "usage-tracking",
+    "openai-compatible",
+    "cost-estimation",
+    "offline"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,25 @@
+name: Usage log format request
+description: Suggest a sanitized OpenAI-compatible log shape for the analyzer.
+title: "Support usage log shape: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please remove prompts, completions, secrets, account ids, and customer data before sharing examples.
+  - type: textarea
+    id: shape
+    attributes:
+      label: Sanitized shape
+      description: Paste a minimal redacted JSON example or describe the gateway fields.
+      placeholder: '{"route":"/v1/responses","model":"example-model","usage":{"input_tokens":100,"output_tokens":20}}'
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Desired report output
+      description: What summary, bucket, or budget view should this enable?
+    validations:
+      required: true

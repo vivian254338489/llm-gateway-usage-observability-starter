@@ -1,0 +1,29 @@
+name: Provider pricing refresh
+description: Track a pricing table refresh from current provider documentation.
+title: "Refresh pricing for: "
+labels:
+  - documentation
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: Provider or gateway
+      placeholder: Example provider name
+    validations:
+      required: true
+  - type: textarea
+    id: docs
+    attributes:
+      label: Current pricing docs
+      description: Link to official provider documentation and summarize the model rows to update.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I understand sample prices in this repo are placeholders.
+          required: true
+        - label: I did not paste API keys, billing account ids, or private customer data.
+          required: true
